@@ -3,6 +3,10 @@
 <p align="center"><strong>Software Architecture · Engineering Leadership · Artificial Intelligence</strong></p>
 
 <p align="center">
+  <strong>English</strong> &nbsp;·&nbsp; <a href="https://github.com/onurkipel/onurkipel/blob/main/README.tr.md">Türkçe</a>
+</p>
+
+<p align="center">
   <a href="https://onurkipel.com">Website</a> &nbsp;·&nbsp;
   <a href="https://www.linkedin.com/in/onur-kipel/">LinkedIn</a>
 </p>
