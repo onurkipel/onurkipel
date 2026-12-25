@@ -3,12 +3,9 @@
 <p align="center"><strong>Yazılım Mimarisi · Mühendislik Liderliği · Yapay Zekâ</strong></p>
 
 <p align="center">
-  <a href="https://github.com/onurkipel">English</a> &nbsp;·&nbsp; <strong>Türkçe</strong>
-</p>
-
-<p align="center">
   <a href="https://onurkipel.com">Web Sitesi</a> &nbsp;·&nbsp;
-  <a href="https://www.linkedin.com/in/onur-kipel/">LinkedIn</a>
+  <a href="https://www.linkedin.com/in/onur-kipel/">LinkedIn</a> &nbsp;·&nbsp;
+  <a href="https://github.com/onurkipel">EN</a>
 </p>
 
 ---
